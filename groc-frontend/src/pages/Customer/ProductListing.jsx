@@ -153,7 +153,8 @@ export default function ProductListing() {
     <div className="bg-[#f8fafc] min-h-screen">
 
       {/* HEADER */}
-      <header className="bg-white border-b px-6 md:px-16 py-10">
+      <header className="bg-white border-b px-0 py-10">
+
         <div className="flex items-center gap-2 text-xs text-gray-400 mb-3">
           Home <ChevronRight size={12} />
           <span className="text-emerald-600">Shop</span>
@@ -167,7 +168,9 @@ export default function ProductListing() {
       </header>
 
       {/* CATEGORIES */}
-      <section className="px-6 md:px-16 py-10 flex gap-5 overflow-x-auto">
+      {/* <section className="px-6 md:px-16 py-10 flex gap-5 overflow-x-auto"> */}
+        <section className="px-0 py-0 flex gap-5 overflow-x-auto">
+
         {categories.map((cat) => {
           const active = selectedCategory === cat;
           return (
@@ -197,7 +200,9 @@ export default function ProductListing() {
       </section>
 
       {/* SEARCH & SORT */}
-      <div className="sticky top-0 z-30 bg-white/80 backdrop-blur border-y px-6 md:px-16 py-4 flex flex-col md:flex-row gap-4">
+      {/* <div className="sticky top-0 z-30 bg-white/80 backdrop-blur border-y px-6 md:px-16 py-4 flex flex-col md:flex-row gap-4"> */}
+      <div className="sticky top-0 z-30 bg-white/80 backdrop-blur border-y px-4 py-4">
+
         <div className="relative flex-1">
           <Search className="absolute left-4 top-1/2 -translate-y-1/2 text-gray-400" />
           <input
@@ -226,7 +231,11 @@ export default function ProductListing() {
       </div>
 
       {/* PRODUCTS */}
-      <main className="px-6 md:px-16 py-14">
+      {/* <main className="px-6 md:px-16 py-14"> */}
+        {/* <main className="px-4 py-14"> */}
+          <main className="px-0 py-14">
+
+
         {loading ? (
           <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-6">
             {[...Array(10)].map((_, i) => (
