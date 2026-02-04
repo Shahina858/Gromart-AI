@@ -25,6 +25,7 @@ build/
 # Environment variables
 # ======================
 .env
+# Backend/.env
 Backend/.env
 groc-frontend/.env
 !.env.example
