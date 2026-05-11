@@ -5,7 +5,7 @@ import CartItem from "../../components/CartItem";
 
 export default function Cart() {
   const { cart, total, clearCart } = useCart();
-  const navigate = useNavigate();
+  const navigate = useNavigate(); 
 
   const handleCheckout = () => {
     navigate("/customer/checkout");
